@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Roboto", "Inter", sans-serif;
+  --font-display: "Poppins", sans-serif;
+  --color-brand-blue: #0b3c5d;
+  --color-brand-orange: #ff7000;
+  --color-brand-orange-dark: #cc5500;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #f8fafc;
+  color: #0b3c5d;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
+}
