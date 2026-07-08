@@ -1,0 +1,6 @@
+{
+  "name": "Cotizador UpConta",
+  "description": "Cotizador comercial profesional y generador de propuestas en PDF para UpConta.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
